@@ -1,0 +1,8 @@
+{
+  "appId": "gr.americano.padel",
+  "appName": "Americano Padel",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
